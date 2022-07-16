@@ -1,1 +1,1 @@
-Welcome to the XSE360 wiki!
+i dont know how to remove this pls help me
